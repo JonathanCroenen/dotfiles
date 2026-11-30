@@ -2,6 +2,11 @@
 
 git submodule update --init
 
+# Keep machine-local auto mode rules (autoMode in claude/settings.json) out of the public repo
+git config filter.strip-automode.clean "jq 'del(.autoMode)'"
+git config filter.strip-automode.smudge cat
+git config filter.strip-automode.required true
+
 OS=$(uname)
 if ! command -v zsh > /dev/null 2>&1
 then

@@ -31,6 +31,14 @@ Example: `dynamically size prompt based on available width + fix char shift in s
 
 **How to apply:** After editing any file under the dotfiles `claude/` or `agents/` directories at my request, stage, commit (following the short-lowercase-commits style), and push right away.
 
+## no-automode-in-dotfiles
+
+*Never commit the `autoMode` section of the dotfiles `claude/settings.json`.*
+
+**Why:** The dotfiles repo is public, and `autoMode` (written by `/auto-mode-setup` or `/permissions`) describes employer internals: private repos, internal services, secret names. Claude Code only reads `autoMode` from user settings, so it has to stay in this file locally.
+
+**How to apply:** A git clean filter (`strip-automode`, set up by `setup.sh`, declared in `.gitattributes`) drops `autoMode` from what git stores. Before committing `claude/settings.json`, check `git config filter.strip-automode.clean` is set in that clone; if it isn't, run the three `git config` lines from `setup.sh` first. Never work around the filter.
+
 ## uv-over-system-python
 
 *In Python projects, always use `uv` instead of the system-installed Python.*
