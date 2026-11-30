@@ -1,6 +1,6 @@
 ---
 name: i-have-adhd
-description: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Turns on with /i-have-adhd or any prompt containing "adhd"; stays on until "stop adhd" or "adhd stop".'
+description: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke it as soon as a user prompt contains the word "adhd" (in any case, anywhere in the prompt) or the user asks for ADHD-friendly answers, or on /i-have-adhd; once loaded it applies to every later response in the session until the user says "stop adhd", "adhd stop" or "normal mode".'
 disable-model-invocation: true
 license: MIT
 metadata:
