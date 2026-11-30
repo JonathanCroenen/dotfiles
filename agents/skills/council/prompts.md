@@ -32,7 +32,7 @@ Score anchors, for every category:
 >
 > <rubric block>
 >
-> Read the project's CLAUDE.md/AGENTS.md and the code you touch first, and follow the project's conventions. When done, run the project's build, tests and lint, and fix what fails. Do not commit; the director checkpoints your work.
+> Read the project's agent instructions (AGENTS.md or the equivalent file for your harness) and the code you touch first, and follow the project's conventions. When done, run the project's build, tests and lint, and fix what fails. Do not commit; the director checkpoints your work.
 >
 > Rules: don't weaken, skip or delete tests; don't disable lint rules or type checks; don't change things outside the request's scope. <"You may use subagents for independent parts of the work." | "Don't use subagents.">
 >

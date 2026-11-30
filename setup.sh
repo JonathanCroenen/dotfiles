@@ -46,7 +46,7 @@ ln -sf "$DOTFILES/claude/CLAUDE.md" "$HOME/.agents/AGENTS.md"
 ln -sf "$DOTFILES/claude/CLAUDE.md" "$HOME/.codex/AGENTS.md"
 ln -sf "$DOTFILES/claude/settings.json" "$HOME/.claude/settings.json"
 
-for skill in "$DOTFILES"/claude/skills/*/; do
+for skill in "$DOTFILES"/agents/skills/*/; do
   name=$(basename "$skill")
   target="${skill%/}"
   ln -sfn "$target" "$HOME/.claude/skills/$name"
