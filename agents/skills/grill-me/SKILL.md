@@ -35,7 +35,7 @@ Argue back when an answer has a cost the user may not see; say what it is once, 
 
 ## Facts vs decisions
 
-Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, code, docs, tools, the web), dispatch a fresh-context subagent to find it (in Claude Code: `Agent` with a read-only type such as `Explore`, never `fork`; in Antigravity / Gemini: `invoke_subagent` with `TypeName: "research"`; in T3 Code across providers: `delegate_task`); don't ask the user for anything you could look up yourself. A quick lookup whose target you already know you can just do inline.
+Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, code, docs, tools, the web), dispatch a fresh-context subagent to find it (your harness's read-only or research subagent type, never a fork of yourself); don't ask the user for anything you could look up yourself. A quick lookup whose target you already know you can just do inline.
 
 Don't block on it: a running exploration is an unsettled prerequisite, so only the questions downstream of it wait for the subagent to report; ask the rest of the frontier now.
 
