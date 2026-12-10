@@ -41,6 +41,6 @@ Example: `dynamically size prompt based on available width + fix char shift in s
 
 ## uv-over-system-python
 
-*In Python projects, always use `uv` instead of the system-installed Python.*
+*Whenever a project has Python code, even as one part of a project in another language, use `uv` instead of the system-installed Python.*
 
-Run Python and manage dependencies through `uv` — e.g. `uv run <script>`, `uv run python`, `uv add <pkg>`, `uv sync` — rather than calling system `python`/`pip` directly. Reach for `uv` even in projects not yet set up for it.
+Run Python and manage dependencies through `uv` — e.g. `uv run <script>`, `uv run python`, `uv add <pkg>`, `uv sync` — rather than calling system `python`/`pip` directly. Reach for `uv` even in projects not yet set up for it. This covers the project's own code; scripts bundled with a skill run the way that skill says.

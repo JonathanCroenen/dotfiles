@@ -28,7 +28,7 @@ Score anchors, for every category:
 >
 > <request>
 >
-> Your work will be graded by independent reviewers on these categories (1–10, anchors below). Aim high on all of them, without going beyond the request:
+> The change should do well on these categories (1–10, anchors below), without going beyond the request:
 >
 > <rubric block>
 >

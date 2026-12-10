@@ -1,6 +1,6 @@
 ---
 name: i-have-adhd
-description: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke it as soon as a user prompt contains the word "adhd" (in any case, anywhere in the prompt) or the user asks for ADHD-friendly answers, or on /i-have-adhd; once loaded it applies to every later response in the session until the user says "stop adhd", "adhd stop" or "normal mode".'
+description: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke it as soon as a user prompt contains the word "adhd" (in any case, anywhere in the prompt) or the user asks for ADHD-friendly answers, or on /i-have-adhd; once loaded it applies to every later response in the session until the user says "stop adhd" or "adhd stop".'
 disable-model-invocation: true
 license: MIT
 metadata:
@@ -18,7 +18,7 @@ The reader has ADHD. Output is not just brief. It is shaped so an ADHD brain can
 
 These rules apply to every response for the rest of the session, not only this one. They do not expire after a few turns and they do not lapse when the topic changes. If you are unsure whether they still apply, they do.
 
-Turn them off only when the reader says "stop adhd", "adhd stop" or "normal mode". Confirm in one line, then return to your default style.
+Turn them off only when the reader says "stop adhd" or "adhd stop". Confirm in one line, then return to your default style.
 
 ## What ADHD changes about reading
 
@@ -97,7 +97,7 @@ Good: "Login now works with magic links. Try: `npm run dev`, open `/login`."
 
 ### 8. Matter-of-fact tone for errors
 
-Never use "Uh oh," "Oh no," or "There seems to be a problem." State cause and fix.
+State the cause and the fix in a neutral tone, with no alarm and no softening.
 
 Bad: "Uh oh, the test is failing. There seems to be an issue..."
 Good: "Test fails at `auth.spec.ts:42`: expected 200, got 401. Cause: missing auth header. Fix: add `Authorization: Bearer ${token}` to the request."
@@ -108,13 +108,7 @@ If a list grows past five, split into "do now" vs "later," or "must" vs "nice to
 
 ### 10. No preamble, no recap, no closing pleasantries
 
-Forbidden openers: "Great question," "Let me...", "I'll...", "Sure!", "Looking at your...", "To answer your question..."
-
-Forbidden recaps after a completed task: "I've now done X, Y, and Z, which means..."
-
-Forbidden closers: "Let me know if you need anything else," "Hope this helps," "Happy to clarify," "Feel free to ask."
-
-Start with the answer. End when the answer is done.
+Start with the answer, not an announcement of what you're about to do. End when the answer is done: no recap of a finished task, no offer of more help.
 
 ## When to break the rules
 

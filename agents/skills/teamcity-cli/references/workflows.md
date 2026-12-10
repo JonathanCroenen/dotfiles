@@ -670,7 +670,7 @@ When a build fails, classify the failure before attempting a fix. The classifica
 
 ## Build Chain Debugging
 
-TeamCity's snapshot dependency chains are unique — no competitor has this. When a build in a chain fails, the failure cascades upstream, so multiple builds may show as failed.
+When a build in a chain fails, the failure cascades upstream, so multiple builds may show as failed.
 
 **Find the root failure:**
 
@@ -699,7 +699,7 @@ teamcity run tree <run-id> --json
 
 ## Fixing a Build Failure
 
-End-to-end workflow for diagnosing and fixing a CI failure. Equivalent to GitHub's `gh-fix-ci`.
+End-to-end workflow for diagnosing and fixing a CI failure.
 
 ### Step 1: Find and diagnose
 
@@ -777,7 +777,7 @@ Use the [Failure Classification](#failure-classification) decision tree above.
 
 ## Monitoring Builds Until Green
 
-Loop workflow for watching a build, fixing failures, and retrying. Equivalent to the `babysit-pr` pattern.
+Loop workflow for watching a build, fixing failures, and retrying.
 
 ### Loop
 
@@ -822,7 +822,7 @@ Loop workflow for watching a build, fixing failures, and retrying. Equivalent to
 
 ## Test Reliability Analysis
 
-Identify flaky tests by cross-referencing failures across builds. Equivalent to CircleCI's `find_flaky_tests`.
+Identify flaky tests by cross-referencing failures across builds.
 
 ### Identify potentially flaky tests
 
